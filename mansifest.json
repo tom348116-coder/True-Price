@@ -1,0 +1,12 @@
+{
+    "manifest_version": 3,
+    "name": "True price",
+    "icons": {
+        "32": "images.png"
+    },
+    "version": "0.1",
+    "backgorund": {
+        "service-worker": "service-worker.js",
+        "type": "module"
+    }
+}
