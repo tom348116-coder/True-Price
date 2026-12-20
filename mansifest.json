@@ -6,7 +6,7 @@
     },
     "version": "0.1",
     "backgorund": {
-        "service-worker": "service-worker.js",
+        "service_worker": "service-worker.js",
         "type": "module"
     }
 }
